@@ -48,6 +48,13 @@ a { color: var(--farbe-akzent); }
 
 h1, h2, h3 { line-height: 1.25; }
 
+h1, h2, h3 {
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+p, li, td, figcaption { overflow-wrap: anywhere; }
+
 p, li { max-width: 70ch; }
 
 :focus-visible {
