@@ -62,8 +62,8 @@
 
   <script>
     var pakete = {
-      solo: { name: "Solo-Package", preis: "9,99 € pro Monat" },
-      gruppen: { name: "Gruppen-Package", preis: "49,99 € pro Monat" }
+      solo: { name: "Solo-Package", preis: "9,99 € pro Monat (inkl. 20% USt.)" },
+      gruppen: { name: "Gruppen-Package", preis: "49,99 € pro Monat (inkl. 20% USt.)" }
     };
     var auswahl = pakete[new URLSearchParams(location.search).get("paket")];
     if (auswahl) {
